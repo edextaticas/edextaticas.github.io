@@ -1,9 +1,16 @@
 ---
 title: Catálogo actual
-permalink: /
+permalink: /catalogo/
 plantilla: ancho-completo
 wp_id: post-2
-clases_body: home wp-singular page-template page-template-templates page-template-template-full-width page-template-templatestemplate-full-width-php page page-id-2 custom-background wp-custom-logo wp-embed-responsive wp-theme-twentytwenty wp-child-theme-twentytwenty-child es-ES singular has-full-width-content enable-search-modal missing-post-thumbnail has-no-pagination not-showing-comments show-avatars template-full-width footer-top-visible
+clases_body: >-
+  home wp-singular page-template page-template-templates
+  page-template-template-full-width
+  page-template-templatestemplate-full-width-php page page-id-2
+  custom-background wp-custom-logo wp-embed-responsive wp-theme-twentytwenty
+  wp-child-theme-twentytwenty-child es-ES singular has-full-width-content
+  enable-search-modal missing-post-thumbnail has-no-pagination
+  not-showing-comments show-avatars template-full-width footer-top-visible
 ---
 <div class="cat">
 <div class="port"><a href="/endnotes-1/"><img decoding="async" class="alignnone wp-image-190 size-full" src="/files/2022/06/Endnotes-1-portada-imprenta-1-664x1024.png" alt="" width="1761" height="2481" /></a></div>
