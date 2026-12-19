@@ -3,7 +3,14 @@ title: Endnotes 1
 permalink: /endnotes-1/
 plantilla: ancho-completo
 wp_id: post-1192
-clases_body: wp-singular page-template page-template-templates page-template-template-full-width page-template-templatestemplate-full-width-php page page-id-1192 custom-background wp-custom-logo wp-embed-responsive wp-theme-twentytwenty wp-child-theme-twentytwenty-child es-ES singular has-full-width-content enable-search-modal missing-post-thumbnail has-no-pagination not-showing-comments show-avatars template-full-width footer-top-visible
+clases_body: >-
+  wp-singular page-template page-template-templates
+  page-template-template-full-width
+  page-template-templatestemplate-full-width-php page page-id-1192
+  custom-background wp-custom-logo wp-embed-responsive wp-theme-twentytwenty
+  wp-child-theme-twentytwenty-child es-ES singular has-full-width-content
+  enable-search-modal missing-post-thumbnail has-no-pagination
+  not-showing-comments show-avatars template-full-width footer-top-visible
 ---
 <div class="grid">
 <div class="izq">
@@ -27,7 +34,7 @@ Descargar para impresión: <a href="/files/2024/02/endnotes-1-portada-imprenta.p
 </div>
 <div class="der">
 <p><a href="/endnotes/"><img decoding="async" class="alignleft wp-image-307 size-thumbnail" src="https://pbs.twimg.com/profile_images/1336752328100241414/vYeRJf1y_400x400.jpg" alt="" width="150" height="150" /></a><em>Endnotes</em> es una serie de revistas / libros publicada por un grupo de discusión con sede en Alemania, Reino Unido y Estados Unidos. El grupo original se formó en Brighton en 2005, principalmente a partir de antiguos participantes en la revista <em>Aufheben</em> , después de un intercambio crítico entre <em>Aufheben</em> y la revista francesa <em>Théorie Communiste</em>&#8230; <a href="/endnotes/">(Ver más) </a></p>
-<p><a href="/gilles-dauve/"><img decoding="async" class="alignleft wp-image-307 size-thumbnail" src="/files/2021/04/gilles-dauve-author-crop.jpg" alt="" width="150" height="150" /></a>Gilles Dauvé (seudónimo de Jean Barrot; nacido en 1947) es un teórico político francés, maestro de escuela, y traductor asociado con el comunismo izquierda y la tendencia contemporánea de comunización. En colaboración con otros comunistas de izquierda como François Martin y Karl Nesic, Dauvé ha intentado fusionar, criticar y desarrollar diferentes corrientes comunistas de izquierda&#8230; <a href="/gilles-dauve/">(Ver más) </a></p>
+<p><a href="/gilles-dauve/"><img decoding="async" class="alignleft wp-image-307 size-thumbnail" src="/files/2021/04/gilles-dauve-author-crop.jpg" alt="" width="150" height="150" /></a><p>Gilles Dauvé (seudónimo de Jean Barrot). Nacido en 1947) es un teórico político francés, maestro de escuela, y traductor asociado con el comunismo izquierda y la tendencia contemporánea de comunización. En colaboración con otros comunistas de izquierda como François Martin y Karl Nesic, Dauvé ha intentado fusionar, criticar y desarrollar diferentes corrientes comunistas de izquierda&#8230; <a href="/gilles-dauve/">(Ver más) </a></p>
 <p><a href="/theorie-communiste/"><img loading="lazy" decoding="async" class="alignleft wp-image-307 size-thumbnail" src="/files/2021/04/bandeauAccueil.jpeg" alt="" width="150" height="150" /></a><em>Théorie Communiste</em> es posiblemente una de las revistas más influyentes entre la tendencia de la comunización. La revista es obra de un grupo con sede en Marsella, surgido  del medio del consejismo posterior a Mayo del 68. Se publicó por primera vez en 1977, antes de eso, los miembros del TC estaban asociados anteriormente con grupos concejales, incluidos, entre otros, las revistas&#8230; <a href="/theorie-communiste/">(Ver más) </a></p>
 </div>
 </div>
