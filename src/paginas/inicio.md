@@ -1,6 +1,6 @@
 ---
 title: Catálogo actual
-permalink: /catalogo/
+permalink: /
 plantilla: ancho-completo
 wp_id: post-2
 clases_body: >-
